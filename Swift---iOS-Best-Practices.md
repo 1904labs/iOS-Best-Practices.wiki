@@ -34,16 +34,28 @@ This will eventually lead to a crash. Use guard or if let statements to resolve 
 
 ### SOLID principles 
 Even though some of these might be a bit dated. They might be good to keep in mind since many of the ideas are still valid today.
-S-Single Responsibility Principle (known as SRP)
-O-Open/Closed Principle
-L-Liskov's Substitution Principle
-I-Interface Segregation Principle
-D-Dependency Inversion Principle
+
+_S-Single Responsibility Principle (known as SRP)_
+
+_O-Open/Closed Principle_
+
+_L-Liskov's Substitution Principle_
+
+_I-Interface Segregation Principle_
+
+_D-Dependency Inversion Principle_
+
+***
+
 
 S-A class should have one and only one responsibility
+
 O-A classes should be open for extension but closed for modification. This is already part of OOP, and implies inheritence. Composition is a better pattern through which this should be applied.
+
 L-A parent classes should be easily substituted with their child classes without blowing up the application. Again, this has to do with inheritence as well as protocol oriented programming.
+
 I-Many client specific interfaces are better than one general interface. Break down functionality for better implementation.
+
 D-Classes should depend on abstraction but not on concretion. This is another way to say loose coupling and use of interfaces. It's better to bind to an interface than a concrete type. This gives you the ability to test better as well as swap out functionality without changing your program at large.
 
 ### Converting JSON to Types
@@ -54,7 +66,7 @@ https://app.quicktype.io/
 This should really be built directly into Swift, but unfortunately it is not. Rswift can save you a lot of time and headaches in terms of managing strings, assets, colors, reuse identifier names and more. 
 https://github.com/mac-cain13/R.swift
 
-### Try to not have any constants in your code
+### Remove constants from your code where possible
 These should be managed and stored in files external to the program for easy configuration and changes.
 
 ### Avoid custom things if possible

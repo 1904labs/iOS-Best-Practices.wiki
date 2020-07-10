@@ -1,5 +1,5 @@
 ## Swift Best Practices
-Swift best practices are a budding subject. There are plenty of tips here and there but not many collections of all of them in one place. The purpose of this article is to try and collect as much Swift wisdom as I could find and put it in one place. Without too much talking, let's get started.
+Swift best practices are a budding subject. There are plenty of tips here and there but not many collections of all of them in one place. The purpose of this article is to try and collect as much Swift wisdom as possible and put it in one place. Without too much talking, let's get started.
 
 ### Minimum Requirements
 Before touching any code, it is a good idea to find out what the minimum version of iOS you will support and also which platforms you are going to be coding for. For example: If you are coding for both iPhone and iPad, your approach will be dramatically different. You should also know which iPhone models you are coding for so you can test accordingly. https://developer.apple.com/support/app-store/

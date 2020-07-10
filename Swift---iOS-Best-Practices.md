@@ -91,6 +91,6 @@ using this approach.
 This will help speed up your tests. All you have to do is detect your UI test 
 UIView.setAnimationsEnabled(false)
 
-### UI Updates should happen on the main thread
+### UI updates should happen on the main thread
 Updating the UI on another thread can impact performance negatively and make the app appear to be slow.  
 
